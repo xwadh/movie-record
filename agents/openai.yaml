@@ -1,0 +1,7 @@
+interface:
+  display_name: "Movie Record"
+  short_description: "记录观影总结到 Obsidian 电影知识库"
+  default_prompt: "Use $movie-record to record a watched movie into my Obsidian movie knowledge base."
+
+policy:
+  allow_implicit_invocation: true
